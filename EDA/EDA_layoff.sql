@@ -22,9 +22,9 @@ ORDER BY total_laid_off_industry_wise DESC;
 SELECT YEAR(`date`) as year_wise,
 		sum(total_laid_off) as total_laid
 FROM layoffs_stagging_2
-WHERE YEAR(`date`) is not null
-group by 1
-order by total_laid desc;
+WHERE YEAR(`date`) IS NOT NULL
+GROUP BY 1
+ORDER BY total_laid DESC;
 
 -- month wise along with year
 -- From the layoffs dataset, calculate the total number of employees laid off per month (broken down by year and month). Display the results in chronological order.
@@ -33,9 +33,9 @@ SELECT YEAR(`date`) as year_wise,
 		MONTH(`date`) as month_wise,
 		sum(total_laid_off) as total_laid
 FROM layoffs_stagging_2
-WHERE YEAR(`date`) is not null
-group by 1,2
-order by 1,2;
+WHERE YEAR(`date`) IS NOT NULL
+GROUP BY 1,2
+ORDER BY 1,2;
 
 --  From the layoffs dataset, calculate the total number of layoffs grouped by company stage (e.g., startup, growth, post-IPO, etc.). 
 -- Sort the results so that the stage with the highest layoffs appears first."
